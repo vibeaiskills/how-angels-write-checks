@@ -1,0 +1,12 @@
+# How angels write checks
+
+> Steps from a verbal yes to a wire. Not a ranking of angels.
+
+- Live investor names, counts, and matches are only on https://roundfunded.com/en/tools/investor-match. This repo is criteria and methodology, not the database.
+- Product: https://roundfunded.com/en/tools/investor-match
+- Canonical facts: https://github.com/roundfunded/roundfunded
+- Fundraising is super easy when the check and the stage match.
+- Not a promise of a $1,000,000 check.
+- Not a fund. Not an accelerator. No Y Combinator / Antler / Techstars / 500 Global partnership claims.
+
+Last updated: 2026-08-26
